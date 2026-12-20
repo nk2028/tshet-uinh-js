@@ -1,6 +1,6 @@
 {
   "name": "tshet-uinh",
-  "version": "0.16.0-beta.8",
+  "version": "0.16.0-beta.9",
   "description": "A JavaScript library for the Qieyun phonological system",
   "type": "module",
   "main": "./dist/tshet-uinh.cjs",

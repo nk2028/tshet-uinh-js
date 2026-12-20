@@ -54,7 +54,9 @@ export const 字頭或體by內部條目 = new Map<內部切韻條目, string[]>(
       };
       各條目.push(條目);
 
-      字頭或體by內部條目.set(條目, 字頭或體.slice(1).split('+'));
+      if (字頭或體) {
+        字頭或體by內部條目.set(條目, 字頭或體.slice(1).split('+'));
+      }
     }
 
     by原書小韻.set(當前原書小韻號, 各條目);

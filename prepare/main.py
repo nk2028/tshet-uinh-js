@@ -2,13 +2,13 @@
 
 import bisect
 import csv
-from dataclasses import dataclass
 import hashlib
 import os
-from pathlib import Path
 import re
 import subprocess
 import sys
+from dataclasses import dataclass
+from pathlib import Path
 
 編碼表 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789$_'
 
@@ -61,7 +61,7 @@ def fetch_file(name: str, url: str, md5sum: str | None) -> None:
             print(f'Error: checksum failed for {name}:')
             print(f'  Expected: {md5sum}')
             print(f'  Actual  : {actual_checksum}')
-            exit(2)
+            sys.exit(2)
 
 
 def fetch_tshet_uinh_data(

@@ -65,8 +65,8 @@ def fetch_file(name: str, url: str, md5sum: str | None) -> None:
 
 
 def fetch_tshet_uinh_data(
-    commit: str = '21585e22c8a730ca2fd175112f4d18e16d5ce578',
-    md5sum: str | None = '73fce617bc8c37932f277aa07d2e4bf2',
+    commit: str = '99fcf87c3b492d39959f19fb5c4cae8f37ae14e4',
+    md5sum: str | None = '23fd341834097d0875c881b5a4859bc9',
 ) -> None:
     fetch_file(
         'guangyun.csv',
